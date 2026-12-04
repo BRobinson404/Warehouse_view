@@ -414,7 +414,7 @@ Date Received,Customer,Machine Status,Installing
 10/14/2026,Parker & Company - Monroe,Install Completed,Sharp BP71M45
 10/12/2026,Mercy Medical - Hodge,Install Completed,HP X52952dn
 10/14/2026,Plant Maintenance Services - Crossett,Install Completed,Sharp BP71C31
-11/17/2026,Briarwood Estates at Ruston,Ready for Install,Sharp BPC535WD
+11/17/2026,Briarwood Estates at Ruston,Install Scheduled,Sharp BPC535WD
 11/17/2026,Briarwood Estates at Bastrop,Install Scheduled,Sharp BPC535WD
 10/14/2026,Wound Ostomy Care - West Monroe,Install Completed,Sharp BPB550WD - DS14 highstand on b/o
 10/14/2026,Richardson Medical/Family Health Clinic- Rayville,Install Completed,HP X52952dn
@@ -471,8 +471,8 @@ BACKORDER,Dunn Bapstist Church -  Delhi,On Order,Sharp BPC535WD
 ,Fraser ITT - Forrest Park West - Shreveport,On Order,BP-C535WD
 ,Fraser ITT - Forrest Park East - Shreveport,On Order,BP-C535WD
 ,Fraser ITT- Wellman Funeral Assoc - Shreveport,On Order,BP-C535WD
-11/30/2026,Origin Bank - Birmingham,Ready for Install,HP X677z
-12/1/2026,Jeb Design - Shreveport,In Set-up,Sharp BP71C45 wireless on b/o
+11/30/2026,Origin Bank - Birmingham,Install Scheduled,HP X677z
+12/1/2026,Jeb Design - Shreveport,Ready for Install,Sharp BP71C45 wireless on b/o
 11/30/2026,Neville Jr. High - Monroe,Ready for Install,BPB550WD
 11/30/2026,Great Minds Agency - Monore,Install Scheduled,HP E57540C - Used tag 20227
 ,Dr. Bayonne - West Monroe,On Order,BPB550WD
