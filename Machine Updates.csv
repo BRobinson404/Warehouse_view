@@ -422,7 +422,7 @@ Date Received,Customer,Machine Status,Installing
 11/19/2026,Hillview Homes - Bastrop,Install Completed,Sharp BPC535WD
 10/15/2026,Mark J. Neal Law - Monroe,Install Completed,Sharo BPC545WD
 10/15/2026,ITT - Good Day Farms - Central Ave - Monroe,Install Completed,Sharp MXC428F
-10/15/2026,ITT - Good Day Farms - HWY 80 - Monroe,Customer Delay,Sharp MXC428F
+10/15/2026,ITT - Good Day Farms - HWY 80 - Monroe,Ready for Install,Sharp MXC428F
 10/19/2026,Eason Manufacturing - West Monroe,Install Completed,Sharp BPC545WD
 10/14/2026,Guardian Health Clinic - Rayville,Install Completed,(2) HP X52952dn
 10/29/2026,LaSalle Management,Install Completed,
@@ -450,7 +450,7 @@ Date Received,Customer,Machine Status,Installing
 11/17/2026,Donald Farms - West Monroe,Install Completed,Sharp BPC545WD
 11/5/2026,North Parke Apartments - Doyline,Install Completed,Sharp MXB467F - USED TAG SH22840
 ,SNAP - LA State Police - Bossier,Install Completed,(2) Sharp BP71C36
-11/11/2026,DeSoto Parish Library - Stonewall,Partial Install,Sharp BP51C45
+11/11/2026,DeSoto Parish Library - Stonewall,Install Scheduled,Sharp BP51C45
 11/10/2026,Union Veterinary Clinic - Farmerville,Install Completed,HP X50352dn
 11/23/2026,SNAP - Parkway High School - Bossier,Install Completed,(2)Sharp BP70M75
 backorder,Evangel Christian Academy - Shrevport,Partial Install,"(4)BP70M75, (3)BP71C65, (1)BP71M65"
